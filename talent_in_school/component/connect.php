@@ -1,8 +1,8 @@
 <?php
 $host = "localhost";
 $dbname = "talent_in_school";
-$user = "root";
-$password = "";
+$user = "kabandwa";
+$password = "REMIgius@1995";
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname", $user, $password);
